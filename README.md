@@ -20,22 +20,22 @@ Status legend: ✅ working, ⚠️ no results for the probe query, ❌ failed/ti
 <!-- STATUS_TABLE_START -->
 | Provider | Status | Results | Latency | Note |
 |----------|--------|---------|---------|------|
-| 1337x | ❌ | 0 | 138ms | HTTP 403 from 1337x.to |
-| Bitsearch | ❌ | 0 | 50ms | HTTP 403 from bitsearch.to |
-| Ettv | ❌ | 0 | 176ms | UNABLE_TO_GET_ISSUER_CERT_LOCALLY from www.ettvcentral.com |
-| Eztv | ❌ | 0 | 82ms | HTTP 403 from eztvx.to |
-| Glodls | ❌ | 0 | 1299ms | HTTP 401 from glodls.to |
-| Kickass | ❌ | 0 | 202ms | HTTP 403 from kickasstorrents.to |
-| Limetorrents | ❌ | 0 | 214ms | HTTP 403 from www.limetorrents.lol |
-| Magnetdl | ❌ | 0 | 163ms | HTTP 403 from www.magnetdl.com |
-| Nyaasi | ✅ | 75 | 899ms |  |
-| Piratebay | ❌ | 0 | 304ms | HTTP 403 from apibay.org |
+| 1337x | ❌ | 0 | 109ms | HTTP 403 from 1337x.to |
+| Bitsearch | ❌ | 0 | 77ms | HTTP 403 from bitsearch.to |
+| Ettv | ❌ | 0 | 348ms | UNABLE_TO_GET_ISSUER_CERT_LOCALLY from www.ettvcentral.com |
+| Eztv | ❌ | 0 | 114ms | HTTP 403 from eztvx.to |
+| Glodls | ❌ | 0 | 871ms | HTTP 401 from glodls.to |
+| Kickass | ❌ | 0 | 226ms | HTTP 403 from kickasstorrents.to |
+| Limetorrents | ❌ | 0 | 302ms | HTTP 403 from www.limetorrents.lol |
+| Magnetdl | ❌ | 0 | 161ms | HTTP 403 from www.magnetdl.com |
+| Nyaasi | ✅ | 75 | 1139ms |  |
+| Piratebay | ❌ | 0 | 355ms | HTTP 403 from apibay.org |
 | Rarbg | ⚪ | 0 | 0ms |  |
-| Torlock | ❌ | 0 | 396ms | HTTP 403 from www.torlock.com |
-| Torrentfunk | ❌ | 0 | 394ms | HTTP 403 from www.torrentfunk.com |
-| Torrentgalaxy | ❌ | 0 | 342ms | ENOTFOUND from torrentgalaxy.to |
-| Torrentproject | ⚠️ | 0 | 931ms |  |
-| Zooqle | ❌ | 0 | 438ms | HTTP 403 from zooqle.com |
+| Torlock | ❌ | 0 | 429ms | HTTP 403 from www.torlock.com |
+| Torrentfunk | ❌ | 0 | 511ms | HTTP 403 from www.torrentfunk.com |
+| Torrentgalaxy | ❌ | 0 | 489ms | ENOTFOUND from torrentgalaxy.to |
+| Torrentproject | ⚠️ | 0 | 1296ms |  |
+| Zooqle | ❌ | 0 | 661ms | HTTP 403 from zooqle.com |
 <!-- STATUS_TABLE_END -->
 
 ## Getting Started
