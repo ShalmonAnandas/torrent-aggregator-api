@@ -1,6 +1,7 @@
 import { providersMap, getProvider } from "../providers";
 import Torrent from "../types";
 import { TIMEOUT } from "../config/constants";
+import { withRequestErrors } from "./requestErrors";
 
 const DEFAULT_HEALTH_QUERY = "ubuntu";
 
@@ -82,19 +83,29 @@ export const checkProvidersHealth = async () => {
                 const start = Date.now();
                 const query = healthConfig.query ?? DEFAULT_HEALTH_QUERY;
                 const page = healthConfig.page;
-                const result = await Promise.race([
-                    provider(query, page),
-                    new Promise<Torrent[]>((_, reject) =>
-                        setTimeout(() => reject(new Error("Timeout")), TIMEOUT)
-                    ),
-                ]);
+                let timer: NodeJS.Timeout | undefined;
+                const { result, errors } = await Promise.race([
+                    withRequestErrors(() => provider(query, page)),
+                    new Promise<never>((_, reject) => {
+                        timer = setTimeout(() => reject(new Error("Timeout")), TIMEOUT);
+                    }),
+                ]).finally(() => clearTimeout(timer));
                 const duration = Date.now() - start;
-                return {
-                    name,
-                    status: result.length > 0 ? "working" : "zero_results",
-                    results: result.length,
-                    latency: duration,
-                };
+                if (result.length > 0) {
+                    return { name, status: "working", results: result.length, latency: duration };
+                }
+                // No results and the request itself failed: report it as failed,
+                // with the reason, instead of "no results".
+                if (errors.length > 0) {
+                    return {
+                        name,
+                        status: "failed",
+                        results: 0,
+                        latency: duration,
+                        error: errors[errors.length - 1],
+                    };
+                }
+                return { name, status: "zero_results", results: 0, latency: duration };
             } catch (error) {
                 return {
                     name,

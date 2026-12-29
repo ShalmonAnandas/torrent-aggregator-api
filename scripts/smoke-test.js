@@ -29,7 +29,7 @@ const excerptOf = (json, text) => {
         if (first === undefined) return 'data: []';
         if (typeof first === 'string') return `data: [${json.data.join(', ')}]`;
         if (first && first.name && first.status) {
-            return json.data.map((p) => `${p.name}=${p.status}${p.results !== undefined ? `(${p.results})` : ''}`).join(', ');
+            return json.data.map((p) => `${p.name}=${p.status}${p.results !== undefined ? `(${p.results})` : ''}${p.error ? ` [${p.error}]` : ''}`).join(', ');
         }
         if (first && first.name) {
             return `first: "${String(first.name).slice(0, 60)}" seeders=${first.seeders ?? '-'} size=${first.size ?? '-'} magnet=${first.magnet ? 'yes' : 'no'}`;

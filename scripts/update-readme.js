@@ -43,7 +43,7 @@ const generateTable = (statusData) => {
     // Sort providers by name for consistency
     providers.sort((a, b) => a.name.localeCompare(b.name));
 
-    const header = '| Provider | Status | Results | Latency |\n|----------|--------|---------|---------|';
+    const header = '| Provider | Status | Results | Latency | Note |\n|----------|--------|---------|---------|------|';
 
     const rows = providers.map(provider => {
         const statusIcon = statusIcons[provider.status] || '❌';
@@ -51,7 +51,9 @@ const generateTable = (statusData) => {
         const results = provider.results !== undefined ? provider.results : '-';
         const latency = provider.latency !== undefined ? `${provider.latency}ms` : '-';
 
-        return `| ${displayName} | ${statusIcon} | ${results} | ${latency} |`;
+        const note = provider.error ? String(provider.error).replace(/\|/g, '\\|') : '';
+
+        return `| ${displayName} | ${statusIcon} | ${results} | ${latency} | ${note} |`;
     });
 
     return `${header}\n${rows.join('\n')}`;
