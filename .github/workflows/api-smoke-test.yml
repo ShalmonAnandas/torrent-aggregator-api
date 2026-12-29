@@ -1,0 +1,65 @@
+name: API Smoke Test
+
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: 'Test a deployed instance instead of a local build (for example https://your-app.vercel.app)'
+        required: false
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type check
+        run: npm run ts.check
+
+      - name: Build
+        run: npm run build
+
+      - name: Start API
+        if: ${{ !inputs.base_url }}
+        run: |
+          PORT=3000 nohup node out/src/index.js > api.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:3000/providers > /dev/null; then
+              echo "API is up"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "API did not start"
+          cat api.log
+          exit 1
+
+      - name: Call every endpoint
+        run: node scripts/smoke-test.js
+        env:
+          BASE_URL: ${{ inputs.base_url || 'http://localhost:3000' }}
+
+      - name: Show API log
+        if: always()
+        run: cat api.log || true
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-report
+          path: smoke-report.json
+          if-no-files-found: ignore
