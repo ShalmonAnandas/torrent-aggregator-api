@@ -77,8 +77,7 @@ const call = async ({ name, method = 'GET', path, body, expectStatus, provider }
 const main = async () => {
     // Used only when /providers does not answer with JSON, so the remaining
     // endpoints are still called and reported.
-    const FALLBACK_PROVIDERS = ['1337x', 'bitsearch', 'eztv', 'magnetdl', 'ettv', 'kickass', 'glodls', 'limetorrents',
-        'nyaasi', 'piratebay', 'rarbg', 'torlock', 'torrentfunk', 'torrentgalaxy', 'torrentproject', 'zooqle'];
+    const FALLBACK_PROVIDERS = ['nyaasi', 'therarbg', 'yts', 'knaben', 'torrentscsv'];
     let providers = FALLBACK_PROVIDERS;
     try {
         const providersRes = await fetch(`${BASE_URL}/providers`, { signal: AbortSignal.timeout(TIMEOUT_MS) });
@@ -100,10 +99,10 @@ const main = async () => {
             const page = cfg.page ? `&page=${cfg.page}` : '';
             return { name: `Provider ${p}`, path: `/providers/${p}?query=${q}${page}`, expectStatus: 200, provider: p };
         }),
-        { name: 'Provider without query', path: '/providers/1337x', expectStatus: 400 },
+        { name: 'Provider without query', path: '/providers/nyaasi', expectStatus: 400 },
         { name: 'Unknown provider', path: '/providers/doesnotexist?query=ubuntu', expectStatus: 404 },
-        { name: 'Custom search (POST)', method: 'POST', path: '/search', body: { query: 'ubuntu', providers: ['1337x', 'eztv', 'nyaasi', 'piratebay'] }, expectStatus: 200 },
-        { name: 'Custom search without query', method: 'POST', path: '/search', body: { providers: ['1337x'] }, expectStatus: 400 },
+        { name: 'Custom search (POST)', method: 'POST', path: '/search', body: { query: 'ubuntu', providers: ['nyaasi', 'therarbg', 'knaben', 'torrentscsv'] }, expectStatus: 200 },
+        { name: 'Custom search without query', method: 'POST', path: '/search', body: { providers: ['nyaasi'] }, expectStatus: 400 },
         { name: 'Custom search without providers', method: 'POST', path: '/search', body: { query: 'ubuntu' }, expectStatus: 400 },
         { name: 'Provider status', path: '/status', expectStatus: 200 },
     ];

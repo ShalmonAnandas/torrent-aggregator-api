@@ -5,16 +5,22 @@ import { withRequestErrors } from "./requestErrors";
 
 const DEFAULT_HEALTH_QUERY = "ubuntu";
 
-const PROVIDER_HEALTH_CHECKS: Record<
-    string,
-    { query?: string; page?: string; status?: "retired" }
-> = {
-    ettv: { query: "breaking bad" },
-    eztv: { query: "breaking bad" },
+// Each provider is checked with a query its catalogue is sure to have.
+const PROVIDER_HEALTH_CHECKS: Record<string, { query?: string; page?: string }> = {
+    acgrip: { query: "one piece" },
+    anibt: { query: "one piece" },
+    animetosho: { query: "one piece" },
+    bangumimoe: { query: "one piece" },
+    dmhy: { query: "one piece" },
+    mikan: { query: "one piece" },
+    nekobt: { query: "one piece" },
     nyaasi: { query: "one piece" },
-    rarbg: { status: "retired" },
-    torrentgalaxy: { page: "0" },
-    torrentproject: { page: "0" },
+    shanaproject: { query: "one piece" },
+    subsplease: { query: "one piece" },
+    tokyotosho: { query: "one piece" },
+    internetarchive: { query: "night of the living dead" },
+    showrss: { query: "the" },
+    yts: { query: "matrix" },
 };
 
 const executeProviders = async (
@@ -71,14 +77,6 @@ export const checkProvidersHealth = async () => {
     const results = await Promise.allSettled(
         Object.entries(providersMap).map(async ([name, provider]) => {
             const healthConfig = PROVIDER_HEALTH_CHECKS[name] ?? {};
-            if (healthConfig.status === "retired") {
-                return {
-                    name,
-                    status: "retired",
-                    results: 0,
-                    latency: 0,
-                };
-            }
             try {
                 const start = Date.now();
                 const query = healthConfig.query ?? DEFAULT_HEALTH_QUERY;
