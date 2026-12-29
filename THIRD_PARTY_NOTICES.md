@@ -10,9 +10,9 @@ says at the top which project it came from.
   `src/Jackett.Common/Definitions`, read at commit `7c07d19`)
 - License: GNU General Public License v2.0
 - Ported definitions (site URLs, search paths, CSS selectors and field rules):
-  acgrip, anibt, animetosho-xyz, bangumi-moe, filemood, internetarchive,
+  acgrip, anibt, bangumi-moe, filemood, internetarchive,
   linuxtracker, mikan, noname-club, rutor, shanaproject, showrss,
-  tokyotosho, torrentdownload, yts.
+  tokyotosho, yts.
 
 Because these definitions are GPL-2.0, this repository moved from ISC to GPL-2.0.
 
@@ -48,6 +48,26 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
+
+## torrent-aggregator-api by Nachiket Bhuta
+
+- Project: https://github.com/nachiketbhuta/torrent-aggregator-api, the base of
+  this project. Its package.json declares the ISC license, which permits reuse
+  under GPL-2.0 with this notice kept:
+
+```
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
 ## Written for this project

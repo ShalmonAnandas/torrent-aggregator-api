@@ -1,6 +1,5 @@
 import { aniBT } from "./anibt";
 import { acgRip } from "./acgrip";
-import { animeTosho } from "./animetosho";
 import { bangumiMoe } from "./bangumimoe";
 import { bt4g } from "./bt4g";
 import { dmhy } from "./dmhy";
@@ -20,7 +19,6 @@ import { subsPlease } from "./subsplease";
 import { theRarbg } from "./therarbg";
 import { tokyoTosho } from "./tokyotosho";
 import { torLock } from "./torlock";
-import { torrentDownload } from "./torrentdownload";
 import { torrentFunk } from "./torrentfunk";
 import { torrentGalaxy } from "./torrentgalaxy";
 import { torrentsCsv } from "./torrentscsv";
@@ -35,7 +33,6 @@ type ProviderFunction = (query: string, page?: string) => Promise<Torrent[]>;
 export const providersMap: Record<string, ProviderFunction> = {
     acgrip: acgRip,
     anibt: aniBT,
-    animetosho: animeTosho,
     bangumimoe: bangumiMoe,
     bt4g: bt4g,
     dmhy: dmhy,
@@ -55,7 +52,6 @@ export const providersMap: Record<string, ProviderFunction> = {
     therarbg: theRarbg,
     tokyotosho: tokyoTosho,
     torlock: torLock,
-    torrentdownload: torrentDownload,
     torrentfunk: torrentFunk,
     torrentgalaxy: torrentGalaxy,
     torrentscsv: torrentsCsv,

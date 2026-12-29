@@ -10,6 +10,41 @@ A powerful API to aggregate torrent search results from multiple providers.
 - Unified JSON response format.
 - Caching for faster responses.
 - Easy to extend with new providers.
+- Each result says which provider it came from (`source`).
+
+## Sources
+
+26 providers. Every one answers plain server requests or offers an official API; none
+depends on getting past bot protection.
+
+| Provider | Site | How it is searched | Content |
+|----------|------|--------------------|---------|
+| acgrip | acg.rip | RSS search feed | Anime (Chinese) |
+| anibt | anibt.net | RSS search feed | Anime |
+| bangumimoe | bangumi.moe | JSON API | Anime |
+| bt4g | bt4gprx.com | RSS search feed | General (DHT search) |
+| dmhy | share.dmhy.org | HTML | Anime (Chinese) |
+| filemood | filemood.com | HTML | General (DHT search) |
+| internetarchive | archive.org | Advanced search JSON API | Public domain and archives |
+| knaben | api.knaben.org | JSON API | General (indexes many trackers) |
+| limetorrents | limetorrents.fun | HTML | General |
+| linuxtracker | linuxtracker.org | HTML | Linux distributions |
+| mikan | mikanani.me | HTML | Anime (Chinese) |
+| nekobt | nekobt.to | JSON API | Anime |
+| nnmclub | nnmclub.to | HTML (windows-1251) | General (Russian) |
+| nyaasi | nyaa.si | HTML | Anime |
+| rutor | rutor.info | HTML | General (Russian) |
+| shanaproject | shanaproject.com | HTML | Anime |
+| showrss | showrss.info | RSS feed, filtered by the query | TV |
+| subsplease | subsplease.org | JSON API | Anime |
+| therarbg | therarbg.to | JSON listings | General (RARBG successor) |
+| tokyotosho | tokyo-tosho.net | HTML | Japanese media |
+| torlock | torlock.com | Official Torznab API | General |
+| torrentfunk | torrentfunk.com | Official Torznab API | General |
+| torrentgalaxy | torrentgalaxy.one | JSON listings | General |
+| torrentscsv | torrents-csv.com | JSON API | General |
+| yourbittorrent | yourbittorrent.com | Official Torznab API | General |
+| yts | yts.pw | Official JSON API | Movies |
 
 ## Provider Status
 
@@ -73,3 +108,9 @@ You can import the Postman collection to explore the API:
 ## Acknowledgements
 
 Special thanks to [Nachiket Bhuta](https://github.com/nachiketbhuta) for providing the base for this project in [torrent-aggregator-api](https://github.com/nachiketbhuta/torrent-aggregator-api.git).
+
+Many providers are ported from [Jackett](https://github.com/Jackett/Jackett)'s indexer definitions (GPL-2.0) and from [Torrent-Api-py](https://github.com/Ryuk-me/Torrent-Api-py) (MIT). See [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
+
+## License
+
+GNU General Public License v2.0 only. See [LICENSE](./LICENSE). The project moved from ISC to GPL-2.0 because it now includes code ported from Jackett.
