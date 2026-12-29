@@ -18,24 +18,24 @@ Check the live status of all providers at: [https://aggregatorapi.shalmon.site/s
 Status legend: ✅ working, ⚠️ no results for the probe query, ❌ failed/timeout, ⚪ retired provider.
 
 <!-- STATUS_TABLE_START -->
-| Provider | Status | Results | Latency |
-|----------|--------|---------|---------|
-| 1337x | ⚠️ | 0 | 157ms |
-| Bitsearch | ⚠️ | 0 | 136ms |
-| Ettv | ⚠️ | 0 | 119ms |
-| Eztv | ⚠️ | 0 | 139ms |
-| Glodls | ⚠️ | 0 | 10022ms |
-| Kickass | ⚠️ | 0 | 125ms |
-| Limetorrents | ⚠️ | 0 | 127ms |
-| Magnetdl | ⚠️ | 0 | 138ms |
-| Nyaasi | ✅ | 75 | 619ms |
-| Piratebay | ⚠️ | 0 | 121ms |
-| Rarbg | ⚪ | 0 | 0ms |
-| Torlock | ⚠️ | 0 | 122ms |
-| Torrentfunk | ⚠️ | 0 | 120ms |
-| Torrentgalaxy | ⚠️ | 0 | 65ms |
-| Torrentproject | ⚠️ | 0 | 610ms |
-| Zooqle | ⚠️ | 0 | 135ms |
+| Provider | Status | Results | Latency | Note |
+|----------|--------|---------|---------|------|
+| 1337x | ❌ | 0 | 145ms | HTTP 403 from 1337x.to |
+| Bitsearch | ❌ | 0 | 100ms | HTTP 403 from bitsearch.to |
+| Ettv | ❌ | 0 | 264ms | UNABLE_TO_GET_ISSUER_CERT_LOCALLY from www.ettvcentral.com |
+| Eztv | ❌ | 0 | 127ms | HTTP 403 from eztvx.to |
+| Glodls | ❌ | 0 | 472ms | DEPTH_ZERO_SELF_SIGNED_CERT from glodls.to |
+| Kickass | ❌ | 0 | 216ms | HTTP 403 from kickasstorrents.to |
+| Limetorrents | ❌ | 0 | 431ms | HTTP 403 from www.limetorrents.lol |
+| Magnetdl | ❌ | 0 | 159ms | HTTP 403 from www.magnetdl.com |
+| Nyaasi | ✅ | 75 | 1076ms |  |
+| Piratebay | ❌ | 0 | 500ms | HTTP 403 from apibay.org |
+| Rarbg | ⚪ | 0 | 0ms |  |
+| Torlock | ❌ | 0 | 554ms | HTTP 403 from www.torlock.com |
+| Torrentfunk | ❌ | 0 | 609ms | HTTP 403 from www.torrentfunk.com |
+| Torrentgalaxy | ❌ | 0 | 561ms | ENOTFOUND from torrentgalaxy.to |
+| Torrentproject | ⚠️ | 0 | 1299ms |  |
+| Zooqle | ❌ | 0 | 675ms | HTTP 403 from zooqle.com |
 <!-- STATUS_TABLE_END -->
 
 ## Getting Started
