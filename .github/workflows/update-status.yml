@@ -12,15 +12,45 @@ jobs:
       contents: write
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '18'
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      # Run the API inside the runner so the status check does not depend on
+      # any custom domain staying online.
+      - name: Start API
+        run: |
+          PORT=3000 nohup node out/src/index.js > api.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:3000/providers > /dev/null; then
+              echo "API is up"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "API did not start"
+          cat api.log
+          exit 1
 
       - name: Run update script
         run: node scripts/update-readme.js
+        env:
+          # Set the repository variable STATUS_URL to read a deployed instance instead.
+          STATUS_URL: ${{ vars.STATUS_URL || 'http://localhost:3000/status' }}
+
+      - name: Show API log
+        if: always()
+        run: cat api.log || true
 
       - name: Commit and push changes
         uses: stefanzweifel/git-auto-commit-action@v5
