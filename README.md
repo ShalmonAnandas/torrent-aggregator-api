@@ -55,22 +55,32 @@ Status legend: ✅ working, ⚠️ no results for the probe query, ❌ failed/ti
 <!-- STATUS_TABLE_START -->
 | Provider | Status | Results | Latency | Note |
 |----------|--------|---------|---------|------|
-| 1337x | ❌ | 0 | 109ms | HTTP 403 from 1337x.to |
-| Bitsearch | ❌ | 0 | 77ms | HTTP 403 from bitsearch.to |
-| Ettv | ❌ | 0 | 348ms | UNABLE_TO_GET_ISSUER_CERT_LOCALLY from www.ettvcentral.com |
-| Eztv | ❌ | 0 | 114ms | HTTP 403 from eztvx.to |
-| Glodls | ❌ | 0 | 871ms | HTTP 401 from glodls.to |
-| Kickass | ❌ | 0 | 226ms | HTTP 403 from kickasstorrents.to |
-| Limetorrents | ❌ | 0 | 302ms | HTTP 403 from www.limetorrents.lol |
-| Magnetdl | ❌ | 0 | 161ms | HTTP 403 from www.magnetdl.com |
-| Nyaasi | ✅ | 75 | 1139ms |  |
-| Piratebay | ❌ | 0 | 355ms | HTTP 403 from apibay.org |
-| Rarbg | ⚪ | 0 | 0ms |  |
-| Torlock | ❌ | 0 | 429ms | HTTP 403 from www.torlock.com |
-| Torrentfunk | ❌ | 0 | 511ms | HTTP 403 from www.torrentfunk.com |
-| Torrentgalaxy | ❌ | 0 | 489ms | ENOTFOUND from torrentgalaxy.to |
-| Torrentproject | ⚠️ | 0 | 1296ms |  |
-| Zooqle | ❌ | 0 | 661ms | HTTP 403 from zooqle.com |
+| Acgrip | ✅ | 30 | 615ms |  |
+| Anibt | ✅ | 72 | 381ms |  |
+| Bangumimoe | ✅ | 27 | 391ms |  |
+| Bt4g | ✅ | 15 | 258ms |  |
+| Dmhy | ✅ | 80 | 535ms |  |
+| Filemood | ✅ | 20 | 294ms |  |
+| Internetarchive | ✅ | 50 | 449ms |  |
+| Knaben | ✅ | 50 | 584ms |  |
+| Limetorrents | ❌ | 0 | 76ms | HTTP 403 from www.limetorrents.fun |
+| Linuxtracker | ✅ | 25 | 650ms |  |
+| Mikan | ✅ | 100 | 1395ms |  |
+| Nekobt | ✅ | 50 | 2008ms |  |
+| Nnmclub | ✅ | 50 | 431ms |  |
+| Nyaasi | ✅ | 75 | 624ms |  |
+| Rutor | ✅ | 100 | 550ms |  |
+| Shanaproject | ✅ | 50 | 199ms |  |
+| Showrss | ✅ | 39 | 297ms |  |
+| Subsplease | ✅ | 90 | 274ms |  |
+| Therarbg | ❌ | 0 | 215ms | HTTP 403 from therarbg.to |
+| Tokyotosho | ✅ | 49 | 1016ms |  |
+| Torlock | ✅ | 50 | 876ms |  |
+| Torrentfunk | ✅ | 50 | 654ms |  |
+| Torrentgalaxy | ✅ | 42 | 360ms |  |
+| Torrentscsv | ✅ | 25 | 512ms |  |
+| Yourbittorrent | ✅ | 50 | 664ms |  |
+| Yts | ✅ | 24 | 513ms |  |
 <!-- STATUS_TABLE_END -->
 
 ## Getting Started
