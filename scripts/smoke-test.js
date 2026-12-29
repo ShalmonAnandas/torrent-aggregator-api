@@ -15,12 +15,21 @@ const TIMEOUT_MS = Number(process.env.SMOKE_TIMEOUT_MS) || 120000;
 const REPORT_JSON = process.env.SMOKE_REPORT_JSON || 'smoke-report.json';
 
 // Same probe queries the /status endpoint uses.
+// Same probe queries as the /status health check (src/services/aggregator.ts).
 const PROVIDER_QUERIES = {
-    ettv: { query: 'breaking bad' },
-    eztv: { query: 'breaking bad' },
+    acgrip: { query: 'one piece' },
+    anibt: { query: 'one piece' },
+    bangumimoe: { query: 'one piece' },
+    dmhy: { query: 'one piece' },
+    mikan: { query: 'one piece' },
+    nekobt: { query: 'one piece' },
     nyaasi: { query: 'one piece' },
-    torrentgalaxy: { page: '0' },
-    torrentproject: { page: '0' },
+    shanaproject: { query: 'one piece' },
+    subsplease: { query: 'one piece' },
+    tokyotosho: { query: 'one piece' },
+    internetarchive: { query: 'night of the living dead' },
+    showrss: { query: 'the' },
+    yts: { query: 'matrix' },
 };
 
 const excerptOf = (json, text) => {
