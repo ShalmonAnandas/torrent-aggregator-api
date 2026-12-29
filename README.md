@@ -55,32 +55,32 @@ Status legend: ✅ working, ⚠️ no results for the probe query, ❌ failed/ti
 <!-- STATUS_TABLE_START -->
 | Provider | Status | Results | Latency | Note |
 |----------|--------|---------|---------|------|
-| Acgrip | ✅ | 30 | 1054ms |  |
-| Anibt | ✅ | 72 | 1081ms |  |
-| Bangumimoe | ✅ | 27 | 386ms |  |
-| Bt4g | ✅ | 15 | 669ms |  |
-| Dmhy | ✅ | 80 | 810ms |  |
-| Filemood | ✅ | 20 | 695ms |  |
-| Internetarchive | ✅ | 50 | 563ms |  |
-| Knaben | ✅ | 50 | 827ms |  |
-| Limetorrents | ❌ | 0 | 337ms | HTTP 403 from www.limetorrents.fun |
-| Linuxtracker | ✅ | 25 | 1121ms |  |
-| Mikan | ✅ | 100 | 2026ms |  |
-| Nekobt | ✅ | 50 | 1478ms |  |
-| Nnmclub | ✅ | 50 | 898ms |  |
-| Nyaasi | ✅ | 75 | 962ms |  |
-| Rutor | ✅ | 100 | 991ms |  |
-| Shanaproject | ✅ | 50 | 939ms |  |
-| Showrss | ✅ | 39 | 630ms |  |
-| Subsplease | ✅ | 90 | 897ms |  |
-| Therarbg | ❌ | 0 | 678ms | HTTP 403 from therarbg.to |
-| Tokyotosho | ❌ | 0 | 10009ms | ECONNABORTED from www.tokyo-tosho.net |
-| Torlock | ✅ | 50 | 1345ms |  |
-| Torrentfunk | ✅ | 50 | 1601ms |  |
-| Torrentgalaxy | ✅ | 42 | 1183ms |  |
-| Torrentscsv | ✅ | 25 | 1170ms |  |
-| Yourbittorrent | ✅ | 50 | 1772ms |  |
-| Yts | ✅ | 24 | 1110ms |  |
+| Acgrip | ✅ | 30 | 825ms |  |
+| Anibt | ✅ | 73 | 1325ms |  |
+| Bangumimoe | ✅ | 27 | 458ms |  |
+| Bt4g | ✅ | 15 | 841ms |  |
+| Dmhy | ✅ | 80 | 779ms |  |
+| Filemood | ✅ | 20 | 814ms |  |
+| Internetarchive | ✅ | 50 | 627ms |  |
+| Knaben | ✅ | 50 | 813ms |  |
+| Limetorrents | ❌ | 0 | 305ms | HTTP 403 from www.limetorrents.fun |
+| Linuxtracker | ✅ | 25 | 1046ms |  |
+| Mikan | ✅ | 100 | 3496ms |  |
+| Nekobt | ✅ | 50 | 1881ms |  |
+| Nnmclub | ✅ | 50 | 907ms |  |
+| Nyaasi | ✅ | 75 | 1054ms |  |
+| Rutor | ✅ | 100 | 952ms |  |
+| Shanaproject | ✅ | 50 | 983ms |  |
+| Showrss | ✅ | 39 | 553ms |  |
+| Subsplease | ✅ | 90 | 907ms |  |
+| Therarbg | ❌ | 0 | 569ms | HTTP 403 from therarbg.to |
+| Tokyotosho | ✅ | 49 | 1938ms |  |
+| Torlock | ✅ | 50 | 1913ms |  |
+| Torrentfunk | ✅ | 50 | 1385ms |  |
+| Torrentgalaxy | ✅ | 42 | 1227ms |  |
+| Torrentscsv | ✅ | 25 | 1130ms |  |
+| Yourbittorrent | ✅ | 50 | 1768ms |  |
+| Yts | ✅ | 24 | 1643ms |  |
 <!-- STATUS_TABLE_END -->
 
 ## Getting Started
