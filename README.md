@@ -13,7 +13,7 @@ A powerful API to aggregate torrent search results from multiple providers.
 
 ## Provider Status
 
-Check the live status of all providers at: [https://aggregatorapi.shalmon.site/status](https://aggregatorapi.shalmon.site/status)
+Check the live status of all providers at: [https://aggregatorapi.shalmon.online/status](https://aggregatorapi.shalmon.online/status)
 
 Status legend: ✅ working, ⚠️ no results for the probe query, ❌ failed/timeout, ⚪ retired provider.
 
