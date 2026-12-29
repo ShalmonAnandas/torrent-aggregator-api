@@ -75,8 +75,19 @@ const call = async ({ name, method = 'GET', path, body, expectStatus, provider }
 };
 
 const main = async () => {
-    const providersRes = await fetch(`${BASE_URL}/providers`, { signal: AbortSignal.timeout(TIMEOUT_MS) });
-    const providers = (await providersRes.json()).data || [];
+    // Used only when /providers does not answer with JSON, so the remaining
+    // endpoints are still called and reported.
+    const FALLBACK_PROVIDERS = ['1337x', 'bitsearch', 'eztv', 'magnetdl', 'ettv', 'kickass', 'glodls', 'limetorrents',
+        'nyaasi', 'piratebay', 'rarbg', 'torlock', 'torrentfunk', 'torrentgalaxy', 'torrentproject', 'zooqle'];
+    let providers = FALLBACK_PROVIDERS;
+    try {
+        const providersRes = await fetch(`${BASE_URL}/providers`, { signal: AbortSignal.timeout(TIMEOUT_MS) });
+        const text = await providersRes.text();
+        const list = JSON.parse(text).data;
+        if (Array.isArray(list) && list.length) providers = list;
+    } catch (err) {
+        console.log(`GET /providers did not return the provider list (${err.message}); using the built-in list.`);
+    }
 
     const checks = [
         { name: 'List providers', path: '/providers', expectStatus: 200 },
