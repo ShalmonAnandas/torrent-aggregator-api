@@ -1,0 +1,25 @@
+name: Provider Probes (temporary diagnostics)
+
+on:
+  push:
+    branches: ['diag/**']
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Probe candidate sources
+        run: node diag/probe.mjs diag/out diag/candidates.json
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: probe-results
+          path: diag/out

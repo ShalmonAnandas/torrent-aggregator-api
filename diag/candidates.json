@@ -1,0 +1,373 @@
+[
+ {
+  "id": "ex_1337x",
+  "url": "https://1337x.to/search/ubuntu/1/"
+ },
+ {
+  "id": "ex_1337x_st",
+  "url": "https://1337x.st/search/ubuntu/1/"
+ },
+ {
+  "id": "ex_x1337x_cc",
+  "url": "https://x1337x.cc/search/ubuntu/1/"
+ },
+ {
+  "id": "ex_x1337x_ws",
+  "url": "https://x1337x.ws/search/ubuntu/1/"
+ },
+ {
+  "id": "ex_x1337x_eu",
+  "url": "https://x1337x.eu/search/ubuntu/1/"
+ },
+ {
+  "id": "ex_apibay",
+  "url": "https://apibay.org/q.php?q=ubuntu&cat=0"
+ },
+ {
+  "id": "ex_tpb_org",
+  "url": "https://thepiratebay.org/search.php?q=ubuntu"
+ },
+ {
+  "id": "ex_bitsearch",
+  "url": "https://bitsearch.to/search?q=ubuntu&page=1&sort=seeders"
+ },
+ {
+  "id": "ex_bitsearch_root",
+  "url": "https://bitsearch.to/"
+ },
+ {
+  "id": "ex_eztv_search",
+  "url": "https://eztvx.to/search/breaking-bad"
+ },
+ {
+  "id": "ex_eztv_api",
+  "url": "https://eztvx.to/api/get-torrents?limit=5&page=1"
+ },
+ {
+  "id": "ex_eztv_re",
+  "url": "https://eztv.re/"
+ },
+ {
+  "id": "ex_eztv_wf",
+  "url": "https://eztv.wf/"
+ },
+ {
+  "id": "ex_ettv",
+  "url": "https://www.ettvcentral.com/torrents-search.php?search=breaking+bad"
+ },
+ {
+  "id": "ex_glodls",
+  "url": "https://glodls.to/search_results.php?search=ubuntu"
+ },
+ {
+  "id": "ex_kickass",
+  "url": "https://kickasstorrents.to/usearch/ubuntu/1/"
+ },
+ {
+  "id": "ex_kickass_ws",
+  "url": "https://kickass.ws/"
+ },
+ {
+  "id": "ex_lime_lol",
+  "url": "https://www.limetorrents.lol/search/all/ubuntu/seeds/1/"
+ },
+ {
+  "id": "ex_lime_fun",
+  "url": "https://www.limetorrents.fun/search/all/ubuntu/seeds/1/"
+ },
+ {
+  "id": "ex_magnetdl",
+  "url": "https://www.magnetdl.com/u/ubuntu/se/desc/"
+ },
+ {
+  "id": "ex_magnetdl_root",
+  "url": "https://www.magnetdl.com/"
+ },
+ {
+  "id": "ex_torlock",
+  "url": "https://www.torlock.com/all/torrents/ubuntu/1.html"
+ },
+ {
+  "id": "ex_torrentfunk",
+  "url": "https://www.torrentfunk.com/all/torrents/ubuntu.html"
+ },
+ {
+  "id": "ex_tgx",
+  "url": "https://torrentgalaxy.to/torrents.php?search=ubuntu"
+ },
+ {
+  "id": "ex_tgx_one",
+  "url": "https://torrentgalaxy.one/"
+ },
+ {
+  "id": "ex_torrentproject",
+  "url": "https://torrentproject.se/?t=ubuntu&p=0&orderby=seeders"
+ },
+ {
+  "id": "ex_torrentproject2",
+  "url": "https://torrentproject2.com/?t=ubuntu"
+ },
+ {
+  "id": "ex_zooqle",
+  "url": "https://zooqle.com/search?q=ubuntu"
+ },
+ {
+  "id": "ex_nyaa",
+  "url": "https://nyaa.si/?f=0&c=0_0&q=one+piece&p=1"
+ },
+ {
+  "id": "n_torrentscsv",
+  "url": "https://torrents-csv.com/service/search?q=ubuntu&size=20"
+ },
+ {
+  "id": "n_knaben_site",
+  "url": "https://knaben.org/search/ubuntu/0/1/seeders"
+ },
+ {
+  "id": "n_rarbgdump",
+  "url": "https://rarbgdump.com/"
+ },
+ {
+  "id": "n_rarbgdump_s",
+  "url": "https://rarbgdump.com/search/ubuntu"
+ },
+ {
+  "id": "n_trk",
+  "url": "https://trk.st/"
+ },
+ {
+  "id": "n_rutor",
+  "url": "https://rutor.is/search/0/0/000/0/ubuntu"
+ },
+ {
+  "id": "n_rutor_info",
+  "url": "https://rutor.info/search/0/0/000/0/ubuntu"
+ },
+ {
+  "id": "n_uztracker",
+  "url": "https://uztracker.me/tracker.php?nm=ubuntu"
+ },
+ {
+  "id": "n_nnmclub",
+  "url": "https://nnmclub.to/forum/tracker.php?nm=ubuntu"
+ },
+ {
+  "id": "n_ext",
+  "url": "https://ext.to/search/?q=ubuntu"
+ },
+ {
+  "id": "n_ext_search",
+  "url": "https://search.extto.com/"
+ },
+ {
+  "id": "n_bt4g_rss",
+  "url": "https://bt4gprx.com/search?q=ubuntu&page=rss"
+ },
+ {
+  "id": "n_bt4g",
+  "url": "https://bt4gprx.com/search?q=ubuntu"
+ },
+ {
+  "id": "n_filemood",
+  "url": "https://filemood.com/result?q=ubuntu"
+ },
+ {
+  "id": "n_filemood_root",
+  "url": "https://filemood.com/"
+ },
+ {
+  "id": "n_btdig",
+  "url": "https://btdig.com/search?q=ubuntu"
+ },
+ {
+  "id": "n_damagnet",
+  "url": "https://damag.net/"
+ },
+ {
+  "id": "n_trove",
+  "url": "https://trovesearch.org/"
+ },
+ {
+  "id": "n_torrentquest",
+  "url": "https://torrentquest.com/"
+ },
+ {
+  "id": "n_extratorrent",
+  "url": "https://extratorrent.st/search/?search=ubuntu"
+ },
+ {
+  "id": "n_extratorrent_root",
+  "url": "https://extratorrent.st/"
+ },
+ {
+  "id": "n_blackhole",
+  "url": "https://theblackholebay.lol/"
+ },
+ {
+  "id": "n_snowfl",
+  "url": "https://snowfl.com/"
+ },
+ {
+  "id": "n_uindex",
+  "url": "https://uindex.org/search.php?search=ubuntu&c=0"
+ },
+ {
+  "id": "n_uindex_root",
+  "url": "https://uindex.org/"
+ },
+ {
+  "id": "n_0mag",
+  "url": "https://www.0mag.net/search?q=ubuntu"
+ },
+ {
+  "id": "n_16mag",
+  "url": "https://16mag.net/search?q=ubuntu"
+ },
+ {
+  "id": "n_0mag_root",
+  "url": "https://www.0mag.net/"
+ },
+ {
+  "id": "v_yts_pw",
+  "url": "https://yts.pw/api/v2/list_movies.json?query_term=matrix"
+ },
+ {
+  "id": "v_yts_mx",
+  "url": "https://yts.mx/api/v2/list_movies.json?query_term=matrix"
+ },
+ {
+  "id": "v_yts_lt",
+  "url": "https://yts.lt/api/v2/list_movies.json?query_term=matrix"
+ },
+ {
+  "id": "v_yifymovies",
+  "url": "https://yifymovies.xyz/"
+ },
+ {
+  "id": "v_youplex",
+  "url": "https://youplex.cc/"
+ },
+ {
+  "id": "v_cinemacity",
+  "url": "https://cinemacity.cc/"
+ },
+ {
+  "id": "v_kontrast",
+  "url": "https://kontrast.top/"
+ },
+ {
+  "id": "v_torrentsurf",
+  "url": "https://torrentsurf.to/"
+ },
+ {
+  "id": "v_msearch",
+  "url": "https://msearch.vercel.app/"
+ },
+ {
+  "id": "v_q62",
+  "url": "https://q62flix.ws/"
+ },
+ {
+  "id": "v_rarbglite",
+  "url": "https://rarbglite.github.io/"
+ },
+ {
+  "id": "v_pdt",
+  "url": "https://www.publicdomaintorrents.info/"
+ },
+ {
+  "id": "v_1tube",
+  "url": "https://www.1tube.org/torrent"
+ },
+ {
+  "id": "v_dvdeez",
+  "url": "https://dvdeez.top/"
+ },
+ {
+  "id": "a_nyaa_iss_one",
+  "url": "https://nyaa.iss.one/?q=one+piece"
+ },
+ {
+  "id": "a_nyaa_iss_ink",
+  "url": "https://nyaa.iss.ink/?q=one+piece"
+ },
+ {
+  "id": "a_animetosho_json",
+  "url": "https://feed.animetosho.org/json?q=one%20piece"
+ },
+ {
+  "id": "a_animetosho",
+  "url": "https://animetosho.net/search?q=one+piece"
+ },
+ {
+  "id": "a_tokyotosho",
+  "url": "https://www.tokyotosho.info/search.php?terms=one+piece"
+ },
+ {
+  "id": "a_tokyotosho_rss",
+  "url": "https://www.tokyotosho.info/rss.php?terms=one+piece"
+ },
+ {
+  "id": "a_nekobt",
+  "url": "https://nekobt.to/"
+ },
+ {
+  "id": "a_nekobt_api",
+  "url": "https://nekobt.to/api/v1/torrents/search?query=one%20piece"
+ },
+ {
+  "id": "a_tsukihime",
+  "url": "https://tsukihime.org/"
+ },
+ {
+  "id": "a_yumezone",
+  "url": "https://yumezone.live/torrents"
+ },
+ {
+  "id": "a_shana",
+  "url": "https://www.shanaproject.com/search/?title=one+piece"
+ },
+ {
+  "id": "a_anirena",
+  "url": "https://www.anirena.com/?s=one+piece"
+ },
+ {
+  "id": "a_anirena_rss",
+  "url": "https://www.anirena.com/rss?s=one+piece"
+ },
+ {
+  "id": "a_subsplease",
+  "url": "https://subsplease.org/api/?f=search&tz=UTC&s=one%20piece"
+ },
+ {
+  "id": "o_archive",
+  "url": "https://archive.org/advancedsearch.php?q=ubuntu+AND+format%3A%22Archive+BitTorrent%22&fl%5B%5D=identifier&rows=5&output=json"
+ },
+ {
+  "id": "o_academic",
+  "url": "https://academictorrents.com/browse.php?search=imagenet"
+ },
+ {
+  "id": "o_linuxtracker",
+  "url": "https://linuxtracker.org/index.php?page=torrents&search=ubuntu"
+ },
+ {
+  "id": "n_knaben_api",
+  "url": "https://api.knaben.org/v1",
+  "method": "POST",
+  "headers": {
+   "Content-Type": "application/json"
+  },
+  "body": {
+   "search_type": "100%",
+   "search_field": "title",
+   "query": "ubuntu",
+   "order_by": "seeders",
+   "order_direction": "desc",
+   "from": 0,
+   "size": 20,
+   "hide_unsafe": true,
+   "hide_xxx": true
+  }
+ }
+]
