@@ -15,12 +15,21 @@ const TIMEOUT_MS = Number(process.env.SMOKE_TIMEOUT_MS) || 120000;
 const REPORT_JSON = process.env.SMOKE_REPORT_JSON || 'smoke-report.json';
 
 // Same probe queries the /status endpoint uses.
+// Same probe queries as the /status health check (src/services/aggregator.ts).
 const PROVIDER_QUERIES = {
-    ettv: { query: 'breaking bad' },
-    eztv: { query: 'breaking bad' },
+    acgrip: { query: 'one piece' },
+    anibt: { query: 'one piece' },
+    bangumimoe: { query: 'one piece' },
+    dmhy: { query: 'one piece' },
+    mikan: { query: 'one piece' },
+    nekobt: { query: 'one piece' },
     nyaasi: { query: 'one piece' },
-    torrentgalaxy: { page: '0' },
-    torrentproject: { page: '0' },
+    shanaproject: { query: 'one piece' },
+    subsplease: { query: 'one piece' },
+    tokyotosho: { query: 'one piece' },
+    internetarchive: { query: 'night of the living dead' },
+    showrss: { query: 'the' },
+    yts: { query: 'matrix' },
 };
 
 const excerptOf = (json, text) => {
@@ -77,8 +86,7 @@ const call = async ({ name, method = 'GET', path, body, expectStatus, provider }
 const main = async () => {
     // Used only when /providers does not answer with JSON, so the remaining
     // endpoints are still called and reported.
-    const FALLBACK_PROVIDERS = ['1337x', 'bitsearch', 'eztv', 'magnetdl', 'ettv', 'kickass', 'glodls', 'limetorrents',
-        'nyaasi', 'piratebay', 'rarbg', 'torlock', 'torrentfunk', 'torrentgalaxy', 'torrentproject', 'zooqle'];
+    const FALLBACK_PROVIDERS = ['nyaasi', 'therarbg', 'yts', 'knaben', 'torrentscsv'];
     let providers = FALLBACK_PROVIDERS;
     try {
         const providersRes = await fetch(`${BASE_URL}/providers`, { signal: AbortSignal.timeout(TIMEOUT_MS) });
@@ -100,10 +108,10 @@ const main = async () => {
             const page = cfg.page ? `&page=${cfg.page}` : '';
             return { name: `Provider ${p}`, path: `/providers/${p}?query=${q}${page}`, expectStatus: 200, provider: p };
         }),
-        { name: 'Provider without query', path: '/providers/1337x', expectStatus: 400 },
+        { name: 'Provider without query', path: '/providers/nyaasi', expectStatus: 400 },
         { name: 'Unknown provider', path: '/providers/doesnotexist?query=ubuntu', expectStatus: 404 },
-        { name: 'Custom search (POST)', method: 'POST', path: '/search', body: { query: 'ubuntu', providers: ['1337x', 'eztv', 'nyaasi', 'piratebay'] }, expectStatus: 200 },
-        { name: 'Custom search without query', method: 'POST', path: '/search', body: { providers: ['1337x'] }, expectStatus: 400 },
+        { name: 'Custom search (POST)', method: 'POST', path: '/search', body: { query: 'ubuntu', providers: ['nyaasi', 'therarbg', 'knaben', 'torrentscsv'] }, expectStatus: 200 },
+        { name: 'Custom search without query', method: 'POST', path: '/search', body: { providers: ['nyaasi'] }, expectStatus: 400 },
         { name: 'Custom search without providers', method: 'POST', path: '/search', body: { query: 'ubuntu' }, expectStatus: 400 },
         { name: 'Provider status', path: '/status', expectStatus: 200 },
     ];

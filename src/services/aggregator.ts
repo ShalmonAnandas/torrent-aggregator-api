@@ -5,31 +5,35 @@ import { withRequestErrors } from "./requestErrors";
 
 const DEFAULT_HEALTH_QUERY = "ubuntu";
 
-const PROVIDER_HEALTH_CHECKS: Record<
-    string,
-    { query?: string; page?: string; status?: "retired" }
-> = {
-    ettv: { query: "breaking bad" },
-    eztv: { query: "breaking bad" },
+// Each provider is checked with a query its catalogue is sure to have.
+const PROVIDER_HEALTH_CHECKS: Record<string, { query?: string; page?: string }> = {
+    acgrip: { query: "one piece" },
+    anibt: { query: "one piece" },
+    bangumimoe: { query: "one piece" },
+    dmhy: { query: "one piece" },
+    mikan: { query: "one piece" },
+    nekobt: { query: "one piece" },
     nyaasi: { query: "one piece" },
-    rarbg: { status: "retired" },
-    torrentgalaxy: { page: "0" },
-    torrentproject: { page: "0" },
+    shanaproject: { query: "one piece" },
+    subsplease: { query: "one piece" },
+    tokyotosho: { query: "one piece" },
+    internetarchive: { query: "night of the living dead" },
+    showrss: { query: "the" },
+    yts: { query: "matrix" },
 };
 
-const executeProviders = async (
-    providerFunctions: ((query: string, page?: string) => Promise<Torrent[]>)[],
-    query: string,
-    page: string
-) => {
-    const promises = providerFunctions.map((provider) => {
+type NamedProvider = { name: string; fn: (query: string, page?: string) => Promise<Torrent[]> };
+
+const executeProviders = async (providers: NamedProvider[], query: string, page: string) => {
+    const promises = providers.map(({ name, fn }) => {
         return Promise.race([
             new Promise<Torrent[]>((_, reject) =>
                 setTimeout(() => {
                     reject({ code: 408, message: "Timeout exceeded" });
                 }, TIMEOUT)
             ),
-            provider(query, page),
+            // tag each row with the provider it came from
+            fn(query, page).then((rows) => rows.map((row) => ({ ...row, source: name }))),
         ]);
     });
 
@@ -45,8 +49,8 @@ const executeProviders = async (
 };
 
 export const combineAllTorrents = async (query: string, page: string = "1") => {
-    const providerFunctions = Object.values(providersMap);
-    return executeProviders(providerFunctions, query, page);
+    const providers = Object.entries(providersMap).map(([name, fn]) => ({ name, fn }));
+    return executeProviders(providers, query, page);
 };
 
 export const searchSelectedProviders = async (
@@ -54,31 +58,21 @@ export const searchSelectedProviders = async (
     query: string,
     page: string = "1"
 ) => {
-    const selectedFunctions = providersList
-        .map((name) => getProvider(name))
-        .filter((fn): fn is (query: string, page?: string) => Promise<Torrent[]> =>
-            Boolean(fn)
-        );
+    const selected = providersList
+        .map((name) => ({ name: name.toLowerCase(), fn: getProvider(name) }))
+        .filter((p): p is NamedProvider => Boolean(p.fn));
 
-    if (selectedFunctions.length === 0) {
+    if (selected.length === 0) {
         return [];
     }
 
-    return executeProviders(selectedFunctions, query, page);
+    return executeProviders(selected, query, page);
 };
 
 export const checkProvidersHealth = async () => {
     const results = await Promise.allSettled(
         Object.entries(providersMap).map(async ([name, provider]) => {
             const healthConfig = PROVIDER_HEALTH_CHECKS[name] ?? {};
-            if (healthConfig.status === "retired") {
-                return {
-                    name,
-                    status: "retired",
-                    results: 0,
-                    latency: 0,
-                };
-            }
             try {
                 const start = Date.now();
                 const query = healthConfig.query ?? DEFAULT_HEALTH_QUERY;

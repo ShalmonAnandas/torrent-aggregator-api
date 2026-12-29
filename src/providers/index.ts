@@ -1,61 +1,62 @@
-import { torrent1337x } from "./1337x";
-import { bitSearch } from "./bitsearch";
-import { eztvTorrent } from "./eztv";
-import { magnetDLTorrents } from "./magnetdl";
-import { ettvTorrents } from "./ettv";
-import { kickassTorrents } from "./kickass";
-import { glodLSTorrents } from "./glodls";
+import { aniBT } from "./anibt";
+import { acgRip } from "./acgrip";
+import { bangumiMoe } from "./bangumimoe";
+import { bt4g } from "./bt4g";
+import { dmhy } from "./dmhy";
+import { fileMood } from "./filemood";
+import { internetArchive } from "./internetarchive";
+import { knaben } from "./knaben";
 import { limeTorrents } from "./limetorrents";
+import { linuxTracker } from "./linuxtracker";
+import { mikan } from "./mikan";
+import { nekoBT } from "./nekobt";
+import { nnmClub } from "./nnmclub";
 import { nyaaSITorrents } from "./nyaasi";
-import { pirateBayTorrents } from "./piratebay";
-import { rarbgTorrents } from "./rarbg";
+import { ruTor } from "./rutor";
+import { shanaProject } from "./shanaproject";
+import { showRss } from "./showrss";
+import { subsPlease } from "./subsplease";
+import { theRarbg } from "./therarbg";
+import { tokyoTosho } from "./tokyotosho";
 import { torLock } from "./torlock";
 import { torrentFunk } from "./torrentfunk";
 import { torrentGalaxy } from "./torrentgalaxy";
-import { torrentProject } from "./torrentproject";
-import { zooqle } from "./zooqle";
-import { Provider } from "./base";
+import { torrentsCsv } from "./torrentscsv";
+import { ytsTorrents } from "./yts";
+import { yourBittorrent } from "./yourbittorrent";
 import Torrent from "../types";
-
-// Re-export individual functions if needed elsewhere
-export * from "./1337x";
-export * from "./bitsearch";
-export * from "./eztv";
-export * from "./magnetdl";
-export * from "./ettv";
-export * from "./kickass";
-export * from "./glodls";
-export * from "./limetorrents";
-export * from "./nyaasi";
-export * from "./piratebay";
-export * from "./rarbg";
-export * from "./torlock";
-export * from "./torrentfunk";
-export * from "./torrentgalaxy";
-export * from "./torrentproject";
-export * from "./zooqle";
 
 // Define the type for the provider function
 type ProviderFunction = (query: string, page?: string) => Promise<Torrent[]>;
 
 // Map of provider names to their functions
 export const providersMap: Record<string, ProviderFunction> = {
-    "1337x": torrent1337x,
-    bitsearch: bitSearch,
-    eztv: eztvTorrent,
-    magnetdl: magnetDLTorrents,
-    ettv: ettvTorrents,
-    kickass: kickassTorrents,
-    glodls: glodLSTorrents,
+    acgrip: acgRip,
+    anibt: aniBT,
+    bangumimoe: bangumiMoe,
+    bt4g: bt4g,
+    dmhy: dmhy,
+    filemood: fileMood,
+    internetarchive: internetArchive,
+    knaben: knaben,
     limetorrents: limeTorrents,
+    linuxtracker: linuxTracker,
+    mikan: mikan,
+    nekobt: nekoBT,
+    nnmclub: nnmClub,
     nyaasi: nyaaSITorrents,
-    piratebay: pirateBayTorrents,
-    rarbg: rarbgTorrents,
+    rutor: ruTor,
+    shanaproject: shanaProject,
+    showrss: showRss,
+    subsplease: subsPlease,
+    therarbg: theRarbg,
+    tokyotosho: tokyoTosho,
     torlock: torLock,
     torrentfunk: torrentFunk,
     torrentgalaxy: torrentGalaxy,
-    torrentproject: torrentProject,
-    zooqle: zooqle,
+    torrentscsv: torrentsCsv,
+    yourbittorrent: yourBittorrent,
+    yts: ytsTorrents,
 };
 
 export const getProvider = (name: string): ProviderFunction | undefined => {
