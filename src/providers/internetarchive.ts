@@ -30,7 +30,6 @@ export const internetArchive = (query: string, page: string = "1"): Promise<Torr
                 downloads: d.downloads !== undefined ? String(d.downloads) : undefined,
                 dateUploaded: (d.publicdate || "").split("T")[0],
                 category: d.mediatype || "",
-                seeders: 1,
             };
         });
     });

@@ -23,7 +23,8 @@ export const ruTor = (query: string, page: string = "1"): Promise<Torrent[]> =>
                 name,
                 url: BASE_URL + link.attr("href"),
                 magnet,
-                torrentLink: $(tr).find("a.downgif").attr("href"),
+                // the download link is protocol-relative (//d.rutor.info/download/...)
+                torrentLink: new URL($(tr).find("a.downgif").attr("href") || "/", "https://rutor.info").toString(),
                 infoHash: hashFrom(magnet),
                 size: clean(size),
                 seeders: toNumber($(tr).find("td span.green").text()),
