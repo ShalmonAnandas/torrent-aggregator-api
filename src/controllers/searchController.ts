@@ -47,7 +47,9 @@ export const searchProvider = async (req: Request, res: Response) => {
     }
 
     try {
-        const results = await providerFn(query, page);
+        const source = provider.toLowerCase();
+        // tag rows with their provider, as GET / and POST /search do
+        const results = (await providerFn(query, page)).map((row) => ({ ...row, source }));
         res.send({ data: sortResults(results) });
     } catch (error) {
         console.error(error);
