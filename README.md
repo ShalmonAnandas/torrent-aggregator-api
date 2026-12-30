@@ -55,32 +55,32 @@ Status legend: ✅ working, ⚠️ no results for the probe query, ❌ failed/ti
 <!-- STATUS_TABLE_START -->
 | Provider | Status | Results | Latency | Note |
 |----------|--------|---------|---------|------|
-| Acgrip | ✅ | 30 | 975ms |  |
-| Anibt | ✅ | 73 | 1218ms |  |
-| Bangumimoe | ✅ | 27 | 519ms |  |
-| Bt4g | ✅ | 15 | 859ms |  |
-| Dmhy | ✅ | 80 | 828ms |  |
-| Filemood | ✅ | 20 | 567ms |  |
-| Internetarchive | ✅ | 50 | 829ms |  |
-| Knaben | ✅ | 50 | 879ms |  |
-| Limetorrents | ❌ | 0 | 380ms | HTTP 403 from www.limetorrents.fun |
-| Linuxtracker | ✅ | 25 | 1110ms |  |
-| Mikan | ✅ | 100 | 2116ms |  |
-| Nekobt | ✅ | 50 | 2879ms |  |
-| Nnmclub | ✅ | 50 | 987ms |  |
-| Nyaasi | ✅ | 75 | 1225ms |  |
-| Rutor | ✅ | 100 | 1250ms |  |
-| Shanaproject | ✅ | 50 | 1058ms |  |
-| Showrss | ✅ | 39 | 885ms |  |
-| Subsplease | ✅ | 90 | 1250ms |  |
-| Therarbg | ❌ | 0 | 912ms | HTTP 403 from therarbg.to |
-| Tokyotosho | ✅ | 49 | 1617ms |  |
-| Torlock | ✅ | 50 | 1418ms |  |
-| Torrentfunk | ✅ | 50 | 1696ms |  |
-| Torrentgalaxy | ✅ | 42 | 1053ms |  |
-| Torrentscsv | ✅ | 25 | 1295ms |  |
-| Yourbittorrent | ✅ | 50 | 2116ms |  |
-| Yts | ✅ | 24 | 1701ms |  |
+| Acgrip | ✅ | 30 | 1336ms |  |
+| Anibt | ✅ | 73 | 1214ms |  |
+| Bangumimoe | ✅ | 27 | 842ms |  |
+| Bt4g | ✅ | 15 | 596ms |  |
+| Dmhy | ✅ | 80 | 821ms |  |
+| Filemood | ❌ | 0 | 832ms | HTTP 429 from filemood.com |
+| Internetarchive | ✅ | 50 | 925ms |  |
+| Knaben | ✅ | 50 | 1098ms |  |
+| Limetorrents | ❌ | 0 | 495ms | HTTP 403 from www.limetorrents.fun |
+| Linuxtracker | ❌ | 0 | 1195ms | HTTP 503 from linuxtracker.org |
+| Mikan | ❌ | - | - | Timeout |
+| Nekobt | ✅ | 50 | 3143ms |  |
+| Nnmclub | ✅ | 50 | 1070ms |  |
+| Nyaasi | ✅ | 75 | 1350ms |  |
+| Rutor | ✅ | 100 | 1244ms |  |
+| Shanaproject | ✅ | 50 | 1318ms |  |
+| Showrss | ✅ | 39 | 893ms |  |
+| Subsplease | ✅ | 90 | 1262ms |  |
+| Therarbg | ❌ | 0 | 842ms | HTTP 403 from therarbg.to |
+| Tokyotosho | ❌ | 0 | 10011ms | ECONNABORTED from www.tokyo-tosho.net |
+| Torlock | ✅ | 50 | 1575ms |  |
+| Torrentfunk | ✅ | 50 | 1526ms |  |
+| Torrentgalaxy | ✅ | 42 | 1062ms |  |
+| Torrentscsv | ✅ | 25 | 1342ms |  |
+| Yourbittorrent | ✅ | 50 | 1925ms |  |
+| Yts | ✅ | 24 | 1179ms |  |
 <!-- STATUS_TABLE_END -->
 
 ## Getting Started
